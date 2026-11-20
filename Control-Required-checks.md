@@ -16,7 +16,7 @@ Production stays strict. The Android staging starter can explicitly accept a suc
 
 ## Details
 
-- [Configuration and operating guide](https://github.com/jumahamdan/github-actions/blob/cc25699e7f0e189910a1a7d7b8ebb713a9f2ee9b/docs/runtime-workflows.md)
-- [Exact inputs, outputs and secret names](https://github.com/jumahamdan/github-actions/blob/cc25699e7f0e189910a1a7d7b8ebb713a9f2ee9b/docs/workflow-contracts.md#v2-required)
-- [Workflow source](https://github.com/jumahamdan/github-actions/blob/cc25699e7f0e189910a1a7d7b8ebb713a9f2ee9b/.github/workflows/v2-required.yml)
+- [Configuration and operating guide](https://github.com/jumahamdan/github-actions/blob/abf3e328e9128246abfff39ec352cae9b249dfca/docs/runtime-workflows.md)
+- [Exact inputs, outputs and secret names](https://github.com/jumahamdan/github-actions/blob/abf3e328e9128246abfff39ec352cae9b249dfca/docs/workflow-contracts.md#v2-required)
+- [Workflow source](https://github.com/jumahamdan/github-actions/blob/abf3e328e9128246abfff39ec352cae9b249dfca/.github/workflows/v2-required.yml)
 - [All workflows](https://github.com/jumahamdan/github-actions/wiki/Workflow-index)

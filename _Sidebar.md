@@ -3,6 +3,10 @@
 - [All workflows](https://github.com/jumahamdan/github-actions/wiki/Workflow-index)
 - [Publish Wiki](https://github.com/jumahamdan/github-actions/wiki/Docs-Publish-Wiki)
 
+**Product guides**
+
+- [AliveDoctor CI/CD](https://github.com/jumahamdan/github-actions/wiki/Products-AliveDoctor)
+
 **Control**
 
 - [Control · Product selection](https://github.com/jumahamdan/github-actions/wiki/Control-Product-selection)

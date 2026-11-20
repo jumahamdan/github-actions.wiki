@@ -6,6 +6,8 @@ The current library provides 26 reusable v2 modules and a manually invoked Wiki 
 
 Start with [Getting started](https://github.com/jumahamdan/github-actions/wiki/Getting-started) if you are setting up a product.
 
+For a product example using selected shared actions inside local workflows, see [AliveDoctor CI/CD](https://github.com/jumahamdan/github-actions/wiki/Products-AliveDoctor).
+
 ## Control
 
 - [Control · Product selection](https://github.com/jumahamdan/github-actions/wiki/Control-Product-selection)
