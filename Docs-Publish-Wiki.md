@@ -18,7 +18,7 @@ Each product can reuse this workflow with its own reviewed documentation. Publis
 
 ## Details
 
-- [Publishing instructions](https://github.com/jumahamdan/github-actions/blob/0505fffa8a9b6f230aa831015c6cbc2a706fe98a/docs/wiki-publishing.md)
-- [Workflow and permissions](https://github.com/jumahamdan/github-actions/blob/0505fffa8a9b6f230aa831015c6cbc2a706fe98a/.github/workflows/wiki-publish.yml)
-- [Exact caller contract](https://github.com/jumahamdan/github-actions/blob/0505fffa8a9b6f230aa831015c6cbc2a706fe98a/docs/workflow-contracts.md#wiki-publish)
+- [Publishing instructions](https://github.com/jumahamdan/github-actions/blob/cc25699e7f0e189910a1a7d7b8ebb713a9f2ee9b/docs/wiki-publishing.md)
+- [Workflow and permissions](https://github.com/jumahamdan/github-actions/blob/cc25699e7f0e189910a1a7d7b8ebb713a9f2ee9b/.github/workflows/wiki-publish.yml)
+- [Exact caller contract](https://github.com/jumahamdan/github-actions/blob/cc25699e7f0e189910a1a7d7b8ebb713a9f2ee9b/docs/workflow-contracts.md#wiki-publish)
 - [Workflow index](https://github.com/jumahamdan/github-actions/wiki/Workflow-index)
