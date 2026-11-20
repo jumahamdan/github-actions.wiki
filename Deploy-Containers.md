@@ -1,0 +1,22 @@
+# Deploy · Containers
+
+Publishes, promotes, deploys or recovers selected immutable container releases using the configured operation.
+
+## When to use it
+
+Use it after the image has been built and tested, or for a deliberate recovery using a retained release. This reusable workflow runs only when a product caller invokes it.
+
+## What it produces
+
+Registry, manifest or server-operation evidence. A successful server deployment records health and the selected release identity.
+
+## Setup and limits
+
+An existing Hetzner or other Linux Docker host can use the SSH/Compose path. The product supplies verified host keys, existing credentials, backup and migration/recovery policy. This adapter does not provision a server, rebuild on it or delete data volumes.
+
+## Details
+
+- [Configuration and operating guide](https://github.com/jumahamdan/github-actions/blob/0505fffa8a9b6f230aa831015c6cbc2a706fe98a/docs/containers.md)
+- [Exact inputs, outputs and secret names](https://github.com/jumahamdan/github-actions/blob/0505fffa8a9b6f230aa831015c6cbc2a706fe98a/docs/workflow-contracts.md#v2-container-delivery)
+- [Workflow source](https://github.com/jumahamdan/github-actions/blob/0505fffa8a9b6f230aa831015c6cbc2a706fe98a/.github/workflows/v2-container-delivery.yml)
+- [All workflows](https://github.com/jumahamdan/github-actions/wiki/Workflow-index)

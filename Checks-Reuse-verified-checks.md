@@ -1,0 +1,22 @@
+# Checks · Reuse verified checks
+
+Proves that a previous successful quality run still applies, so a promotion can avoid repeating the same tests.
+
+## When to use it
+
+Use it for promotion checks when the original run, configuration, source inputs, tools and shared implementation can be authenticated and still match. This reusable workflow runs only when a product caller invokes it.
+
+## What it produces
+
+A reuse receipt preserving the original checks, creation time, run and attempt, plus the new verification record. It executes no tests.
+
+## Setup and limits
+
+Missing, changed, failed or expired evidence blocks reuse. The starter’s freshness limit is 24 hours. Current security information, live AI/device checks, signing, deployed health and release authority have their own requirements.
+
+## Details
+
+- [Configuration and operating guide](https://github.com/jumahamdan/github-actions/blob/0505fffa8a9b6f230aa831015c6cbc2a706fe98a/docs/quality-reuse.md)
+- [Exact inputs, outputs and secret names](https://github.com/jumahamdan/github-actions/blob/0505fffa8a9b6f230aa831015c6cbc2a706fe98a/docs/workflow-contracts.md#v2-reuse)
+- [Workflow source](https://github.com/jumahamdan/github-actions/blob/0505fffa8a9b6f230aa831015c6cbc2a706fe98a/.github/workflows/v2-reuse.yml)
+- [All workflows](https://github.com/jumahamdan/github-actions/wiki/Workflow-index)
