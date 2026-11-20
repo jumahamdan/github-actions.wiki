@@ -16,7 +16,7 @@ Reuse the existing signed candidate and project credentials. Never discard uncer
 
 ## Details
 
-- [Configuration and operating guide](https://github.com/jumahamdan/github-actions/blob/abf3e328e9128246abfff39ec352cae9b249dfca/docs/stores.md)
-- [Exact inputs, outputs and secret names](https://github.com/jumahamdan/github-actions/blob/abf3e328e9128246abfff39ec352cae9b249dfca/docs/workflow-contracts.md#v2-mobile-stores)
-- [Workflow source](https://github.com/jumahamdan/github-actions/blob/abf3e328e9128246abfff39ec352cae9b249dfca/.github/workflows/v2-mobile-stores.yml)
+- [Configuration and operating guide](https://github.com/jumahamdan/github-actions/blob/86d07ed4c704b612044c9b82ddf2c5df90dccc00/docs/stores.md)
+- [Exact inputs, outputs and secret names](https://github.com/jumahamdan/github-actions/blob/86d07ed4c704b612044c9b82ddf2c5df90dccc00/docs/workflow-contracts.md#v2-mobile-stores)
+- [Workflow source](https://github.com/jumahamdan/github-actions/blob/86d07ed4c704b612044c9b82ddf2c5df90dccc00/.github/workflows/v2-mobile-stores.yml)
 - [All workflows](https://github.com/jumahamdan/github-actions/wiki/Workflow-index)
