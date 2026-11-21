@@ -16,7 +16,7 @@ The product must configure its exact Apple workflow, private storage location an
 
 ## Details
 
-- [Configuration and operating guide](https://github.com/jumahamdan/github-actions/blob/a0489ad6f2c94f8a3d34b7680ec9f0d3b304ab2e/docs/apple-bridge.md)
-- [Exact inputs, outputs and secret names](https://github.com/jumahamdan/github-actions/blob/a0489ad6f2c94f8a3d34b7680ec9f0d3b304ab2e/docs/workflow-contracts.md#v2-apple-import)
-- [Workflow source](https://github.com/jumahamdan/github-actions/blob/a0489ad6f2c94f8a3d34b7680ec9f0d3b304ab2e/.github/workflows/v2-apple-import.yml)
+- [Configuration and operating guide](https://github.com/jumahamdan/github-actions/blob/d447c2f6b7b65c4cb07034924a00c54ad4742881/docs/apple-bridge.md)
+- [Exact inputs, outputs and secret names](https://github.com/jumahamdan/github-actions/blob/d447c2f6b7b65c4cb07034924a00c54ad4742881/docs/workflow-contracts.md#v2-apple-import)
+- [Workflow source](https://github.com/jumahamdan/github-actions/blob/d447c2f6b7b65c4cb07034924a00c54ad4742881/.github/workflows/v2-apple-import.yml)
 - [All workflows](https://github.com/jumahamdan/github-actions/wiki/Workflow-index)

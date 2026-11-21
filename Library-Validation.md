@@ -16,7 +16,7 @@ The library’s automated checks passed for that revision. It does not certify r
 
 ## Details
 
-- [Validation workflow](https://github.com/jumahamdan/github-actions/blob/a0489ad6f2c94f8a3d34b7680ec9f0d3b304ab2e/.github/workflows/github-actions-ci.yml)
-- [Library maintenance guide](https://github.com/jumahamdan/github-actions/blob/a0489ad6f2c94f8a3d34b7680ec9f0d3b304ab2e/docs/maintaining-workflows.md)
-- [Capability and verification ledger](https://github.com/jumahamdan/github-actions/blob/a0489ad6f2c94f8a3d34b7680ec9f0d3b304ab2e/docs/capabilities.md)
+- [Validation workflow](https://github.com/jumahamdan/github-actions/blob/d447c2f6b7b65c4cb07034924a00c54ad4742881/.github/workflows/github-actions-ci.yml)
+- [Library maintenance guide](https://github.com/jumahamdan/github-actions/blob/d447c2f6b7b65c4cb07034924a00c54ad4742881/docs/maintaining-workflows.md)
+- [Capability and verification ledger](https://github.com/jumahamdan/github-actions/blob/d447c2f6b7b65c4cb07034924a00c54ad4742881/docs/capabilities.md)
 - [All workflows](https://github.com/jumahamdan/github-actions/wiki/Workflow-index)

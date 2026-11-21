@@ -5,7 +5,7 @@ Adopt one product at a time. Keep its current working pipeline while the selecte
 ## Choose the product’s entrypoints
 
 1. Inventory the existing CI, build output, hosting/store targets and release process.
-2. Select the relevant [product caller starters](https://github.com/jumahamdan/github-actions/blob/a0489ad6f2c94f8a3d34b7680ec9f0d3b304ab2e/templates/callers/README.md).
+2. Select the relevant [product caller starters](https://github.com/jumahamdan/github-actions/blob/d447c2f6b7b65c4cb07034924a00c54ad4742881/templates/callers/README.md).
 3. Pin the shared workflows to a reviewed full commit and supply the actual product configuration.
 4. Run the selected checks and verify a real staging candidate before enabling delivery.
 5. Keep production promotion as the product owner’s deliberate decision.
@@ -24,8 +24,8 @@ A successful upload or store submission can still be waiting for processing or r
 
 ## Reference
 
-- [Integration guide](https://github.com/jumahamdan/github-actions/blob/a0489ad6f2c94f8a3d34b7680ec9f0d3b304ab2e/docs/integration.md)
-- [Existing credentials, variables and identity](https://github.com/jumahamdan/github-actions/blob/a0489ad6f2c94f8a3d34b7680ec9f0d3b304ab2e/docs/credentials.md)
-- [Exact caller inputs and outputs](https://github.com/jumahamdan/github-actions/blob/a0489ad6f2c94f8a3d34b7680ec9f0d3b304ab2e/docs/workflow-contracts.md)
-- [Capability coverage and adoption limits](https://github.com/jumahamdan/github-actions/blob/a0489ad6f2c94f8a3d34b7680ec9f0d3b304ab2e/docs/capabilities.md)
+- [Integration guide](https://github.com/jumahamdan/github-actions/blob/d447c2f6b7b65c4cb07034924a00c54ad4742881/docs/integration.md)
+- [Existing credentials, variables and identity](https://github.com/jumahamdan/github-actions/blob/d447c2f6b7b65c4cb07034924a00c54ad4742881/docs/credentials.md)
+- [Exact caller inputs and outputs](https://github.com/jumahamdan/github-actions/blob/d447c2f6b7b65c4cb07034924a00c54ad4742881/docs/workflow-contracts.md)
+- [Capability coverage and adoption limits](https://github.com/jumahamdan/github-actions/blob/d447c2f6b7b65c4cb07034924a00c54ad4742881/docs/capabilities.md)
 - [All workflows](https://github.com/jumahamdan/github-actions/wiki/Workflow-index)

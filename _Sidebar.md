@@ -6,6 +6,7 @@
 **Product guides**
 
 - [AliveDoctor CI/CD](https://github.com/jumahamdan/github-actions/wiki/Products-AliveDoctor)
+- [RiseUp CI/CD](https://github.com/jumahamdan/github-actions/wiki/Products-RiseUp)
 
 **Control**
 
