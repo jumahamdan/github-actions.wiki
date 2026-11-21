@@ -14,9 +14,11 @@ An operation receipt with the verified candidate and affected provider identitie
 
 Use the product’s existing AWS role through temporary credentials. Protected-resource checks and product recovery rules still apply. AWS deployment does not implicitly invoke Bedrock models; live AI evaluation has its own workflow and permissions.
 
+By default, `environment` also selects a GitHub environment and its protection rules. For an AWS role restricted to a branch, set `use-github-environment: false`. That job has no GitHub environment, so its OIDC subject identifies the branch. `environment` still selects the deployment target. Use this only when the role's trust policy and the caller's branch restrictions enforce the intended release access.
+
 ## Details
 
-- [Configuration and operating guide](https://github.com/jumahamdan/github-actions/blob/d6676662e7c40c7a12be7c15162c035c78a94817/docs/deployment.md)
-- [Exact inputs, outputs and secret names](https://github.com/jumahamdan/github-actions/blob/d6676662e7c40c7a12be7c15162c035c78a94817/docs/workflow-contracts.md#v2-aws)
-- [Workflow source](https://github.com/jumahamdan/github-actions/blob/d6676662e7c40c7a12be7c15162c035c78a94817/.github/workflows/v2-aws.yml)
+- [Configuration and operating guide](https://github.com/jumahamdan/github-actions/blob/d7e70ddb823263b5e92a54a956aa8dfd5a252815/docs/deployment.md)
+- [Exact inputs, outputs and secret names](https://github.com/jumahamdan/github-actions/blob/d7e70ddb823263b5e92a54a956aa8dfd5a252815/docs/workflow-contracts.md#v2-aws)
+- [Workflow source](https://github.com/jumahamdan/github-actions/blob/d7e70ddb823263b5e92a54a956aa8dfd5a252815/.github/workflows/v2-aws.yml)
 - [All workflows](https://github.com/jumahamdan/github-actions/wiki/Workflow-index)
