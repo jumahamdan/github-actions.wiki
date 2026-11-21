@@ -16,7 +16,7 @@ Start with the template and retain only the package ecosystems and directories t
 
 ## Details
 
-- [This library’s configuration](https://github.com/jumahamdan/github-actions/blob/d447c2f6b7b65c4cb07034924a00c54ad4742881/.github/dependabot.yml)
-- [Product configuration template](https://github.com/jumahamdan/github-actions/blob/d447c2f6b7b65c4cb07034924a00c54ad4742881/templates/dependabot.yml)
-- [Security setup and limits](https://github.com/jumahamdan/github-actions/blob/d447c2f6b7b65c4cb07034924a00c54ad4742881/docs/security.md#dependency-updates-and-reporting)
+- [This library’s configuration](https://github.com/jumahamdan/github-actions/blob/d6676662e7c40c7a12be7c15162c035c78a94817/.github/dependabot.yml)
+- [Product configuration template](https://github.com/jumahamdan/github-actions/blob/d6676662e7c40c7a12be7c15162c035c78a94817/templates/dependabot.yml)
+- [Security setup and limits](https://github.com/jumahamdan/github-actions/blob/d6676662e7c40c7a12be7c15162c035c78a94817/docs/security.md#dependency-updates-and-reporting)
 - [All workflows](https://github.com/jumahamdan/github-actions/wiki/Workflow-index)

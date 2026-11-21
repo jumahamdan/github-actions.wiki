@@ -16,7 +16,7 @@ Use the product’s existing Google federation and narrowly scoped permissions. 
 
 ## Details
 
-- [Configuration and operating guide](https://github.com/jumahamdan/github-actions/blob/d447c2f6b7b65c4cb07034924a00c54ad4742881/docs/deployment.md)
-- [Exact inputs, outputs and secret names](https://github.com/jumahamdan/github-actions/blob/d447c2f6b7b65c4cb07034924a00c54ad4742881/docs/workflow-contracts.md#v2-firebase)
-- [Workflow source](https://github.com/jumahamdan/github-actions/blob/d447c2f6b7b65c4cb07034924a00c54ad4742881/.github/workflows/v2-firebase.yml)
+- [Configuration and operating guide](https://github.com/jumahamdan/github-actions/blob/d6676662e7c40c7a12be7c15162c035c78a94817/docs/deployment.md)
+- [Exact inputs, outputs and secret names](https://github.com/jumahamdan/github-actions/blob/d6676662e7c40c7a12be7c15162c035c78a94817/docs/workflow-contracts.md#v2-firebase)
+- [Workflow source](https://github.com/jumahamdan/github-actions/blob/d6676662e7c40c7a12be7c15162c035c78a94817/.github/workflows/v2-firebase.yml)
 - [All workflows](https://github.com/jumahamdan/github-actions/wiki/Workflow-index)
