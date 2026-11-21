@@ -16,7 +16,7 @@ The supplied direct mock profile uses an echo provider without provider credenti
 
 ## Details
 
-- [Configuration and operating guide](https://github.com/jumahamdan/github-actions/blob/f10ed34d6918ebecc3a2650fc27671c6fb4d7dea/docs/ai-evaluations.md)
-- [Exact inputs, outputs and secret names](https://github.com/jumahamdan/github-actions/blob/f10ed34d6918ebecc3a2650fc27671c6fb4d7dea/docs/workflow-contracts.md#v2-ai-mock)
-- [Workflow source](https://github.com/jumahamdan/github-actions/blob/f10ed34d6918ebecc3a2650fc27671c6fb4d7dea/.github/workflows/v2-ai-mock.yml)
+- [Configuration and operating guide](https://github.com/jumahamdan/github-actions/blob/a0489ad6f2c94f8a3d34b7680ec9f0d3b304ab2e/docs/ai-evaluations.md)
+- [Exact inputs, outputs and secret names](https://github.com/jumahamdan/github-actions/blob/a0489ad6f2c94f8a3d34b7680ec9f0d3b304ab2e/docs/workflow-contracts.md#v2-ai-mock)
+- [Workflow source](https://github.com/jumahamdan/github-actions/blob/a0489ad6f2c94f8a3d34b7680ec9f0d3b304ab2e/.github/workflows/v2-ai-mock.yml)
 - [All workflows](https://github.com/jumahamdan/github-actions/wiki/Workflow-index)
