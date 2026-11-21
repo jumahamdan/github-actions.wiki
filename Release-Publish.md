@@ -16,7 +16,7 @@ It checks the expected commit, library revision and toolchain. Conflicting asset
 
 ## Details
 
-- [Configuration and operating guide](https://github.com/jumahamdan/github-actions/blob/86d07ed4c704b612044c9b82ddf2c5df90dccc00/docs/releases.md)
-- [Exact inputs, outputs and secret names](https://github.com/jumahamdan/github-actions/blob/86d07ed4c704b612044c9b82ddf2c5df90dccc00/docs/workflow-contracts.md#v2-release-publish)
-- [Workflow source](https://github.com/jumahamdan/github-actions/blob/86d07ed4c704b612044c9b82ddf2c5df90dccc00/.github/workflows/v2-release-publish.yml)
+- [Configuration and operating guide](https://github.com/jumahamdan/github-actions/blob/f10ed34d6918ebecc3a2650fc27671c6fb4d7dea/docs/releases.md)
+- [Exact inputs, outputs and secret names](https://github.com/jumahamdan/github-actions/blob/f10ed34d6918ebecc3a2650fc27671c6fb4d7dea/docs/workflow-contracts.md#v2-release-publish)
+- [Workflow source](https://github.com/jumahamdan/github-actions/blob/f10ed34d6918ebecc3a2650fc27671c6fb4d7dea/.github/workflows/v2-release-publish.yml)
 - [All workflows](https://github.com/jumahamdan/github-actions/wiki/Workflow-index)
