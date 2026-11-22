@@ -16,7 +16,7 @@ Use existing project credentials and retain the original symbol files. Apple too
 
 ## Details
 
-- [Configuration and operating guide](https://github.com/jumahamdan/github-actions/blob/272b33b41668410f2f47c838cdb0e0afa5425a5d/docs/monitoring.md)
-- [Exact inputs, outputs and secret names](https://github.com/jumahamdan/github-actions/blob/272b33b41668410f2f47c838cdb0e0afa5425a5d/docs/workflow-contracts.md#v2-monitoring)
-- [Workflow source](https://github.com/jumahamdan/github-actions/blob/272b33b41668410f2f47c838cdb0e0afa5425a5d/.github/workflows/v2-monitoring.yml)
+- [Configuration and operating guide](https://github.com/jumahamdan/github-actions/blob/c9459104dae17fa4037f448bdede6e13dff742cf/docs/monitoring.md)
+- [Exact inputs, outputs and secret names](https://github.com/jumahamdan/github-actions/blob/c9459104dae17fa4037f448bdede6e13dff742cf/docs/workflow-contracts.md#v2-monitoring)
+- [Workflow source](https://github.com/jumahamdan/github-actions/blob/c9459104dae17fa4037f448bdede6e13dff742cf/.github/workflows/v2-monitoring.yml)
 - [All workflows](https://github.com/jumahamdan/github-actions/wiki/Workflow-index)
