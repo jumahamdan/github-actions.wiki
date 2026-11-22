@@ -16,7 +16,7 @@ Keep it until its consumers have migrated through their own reviewed changes. Re
 
 ## Details
 
-- [Current replacement guidance](https://github.com/jumahamdan/github-actions/blob/d0641ba1444a55495085687ea7dc22a9f3561ff3/docs/quality.md)
-- [Compatibility policy](https://github.com/jumahamdan/github-actions/blob/d0641ba1444a55495085687ea7dc22a9f3561ff3/docs/workflow-catalog.md#legacy-compatibility)
-- [Original callable workflow](https://github.com/jumahamdan/github-actions/blob/d0641ba1444a55495085687ea7dc22a9f3561ff3/.github/workflows/code-quality-typescript.yml)
+- [Current replacement guidance](https://github.com/jumahamdan/github-actions/blob/272b33b41668410f2f47c838cdb0e0afa5425a5d/docs/quality.md)
+- [Compatibility policy](https://github.com/jumahamdan/github-actions/blob/272b33b41668410f2f47c838cdb0e0afa5425a5d/docs/workflow-catalog.md#legacy-compatibility)
+- [Original callable workflow](https://github.com/jumahamdan/github-actions/blob/272b33b41668410f2f47c838cdb0e0afa5425a5d/.github/workflows/code-quality-typescript.yml)
 - [All workflows](https://github.com/jumahamdan/github-actions/wiki/Workflow-index)

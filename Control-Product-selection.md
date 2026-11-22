@@ -16,7 +16,7 @@ Product and shared paths come from the product configuration. This workflow does
 
 ## Details
 
-- [Configuration and operating guide](https://github.com/jumahamdan/github-actions/blob/d0641ba1444a55495085687ea7dc22a9f3561ff3/docs/integration.md)
-- [Exact inputs, outputs and secret names](https://github.com/jumahamdan/github-actions/blob/d0641ba1444a55495085687ea7dc22a9f3561ff3/docs/workflow-contracts.md#v2-plan)
-- [Workflow source](https://github.com/jumahamdan/github-actions/blob/d0641ba1444a55495085687ea7dc22a9f3561ff3/.github/workflows/v2-plan.yml)
+- [Configuration and operating guide](https://github.com/jumahamdan/github-actions/blob/272b33b41668410f2f47c838cdb0e0afa5425a5d/docs/integration.md)
+- [Exact inputs, outputs and secret names](https://github.com/jumahamdan/github-actions/blob/272b33b41668410f2f47c838cdb0e0afa5425a5d/docs/workflow-contracts.md#v2-plan)
+- [Workflow source](https://github.com/jumahamdan/github-actions/blob/272b33b41668410f2f47c838cdb0e0afa5425a5d/.github/workflows/v2-plan.yml)
 - [All workflows](https://github.com/jumahamdan/github-actions/wiki/Workflow-index)
