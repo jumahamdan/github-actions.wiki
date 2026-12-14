@@ -12,11 +12,11 @@ A deployment receipt identifying the candidate, provider, target and result.
 
 ## Setup and limits
 
-Each provider receives only its explicitly named existing token. Review any provider-side automatic deployment triggers to avoid duplicate or ungated deployment. A successful provider operation still needs the product’s deployed health checks.
+Each provider receives only its explicitly named existing token. Review any provider-side automatic deployment triggers to avoid duplicate or ungated deployment. A successful provider operation still needs the product’s deployed health checks; the web-delivery caller can add them with `health: true`. For Cloudflare/OpenNext, deploy the single bundled Worker file (not `.open-next/worker.js`), and use named staging and production Wrangler environments. Production is a second deployment of the same retained candidate, decided by the product owner; `promote` is rollback within one Worker. See the [Cloudflare flow](https://github.com/jumahamdan/github-actions/blob/574a4f7554b49e8b4c82653a53f4dd5b540dfb4e/docs/deployment.md#cloudflare-staging-check-production).
 
 ## Details
 
-- [Configuration and operating guide](https://github.com/jumahamdan/github-actions/blob/6d271810b46709f1d6079d563235f05ef396b0d5/docs/deployment.md)
-- [Exact inputs, outputs and secret names](https://github.com/jumahamdan/github-actions/blob/6d271810b46709f1d6079d563235f05ef396b0d5/docs/workflow-contracts.md#v2-web-deploy)
-- [Workflow source](https://github.com/jumahamdan/github-actions/blob/6d271810b46709f1d6079d563235f05ef396b0d5/.github/workflows/v2-web-deploy.yml)
+- [Configuration and operating guide](https://github.com/jumahamdan/github-actions/blob/574a4f7554b49e8b4c82653a53f4dd5b540dfb4e/docs/deployment.md)
+- [Exact inputs, outputs and secret names](https://github.com/jumahamdan/github-actions/blob/574a4f7554b49e8b4c82653a53f4dd5b540dfb4e/docs/workflow-contracts.md#v2-web-deploy)
+- [Workflow source](https://github.com/jumahamdan/github-actions/blob/574a4f7554b49e8b4c82653a53f4dd5b540dfb4e/.github/workflows/v2-web-deploy.yml)
 - [All workflows](https://github.com/jumahamdan/github-actions/wiki/Workflow-index)

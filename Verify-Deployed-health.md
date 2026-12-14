@@ -12,11 +12,11 @@ A bounded health receipt for the configured HTTP, DNS or TLS checks, without ret
 
 ## Setup and limits
 
-The product selects meaningful assertions and exact targets. A basic successful HTTP response alone does not prove every business flow. Private authenticated probes require the explicit existing credential and trusted branch context.
+The product selects meaningful assertions and exact targets. A basic successful HTTP response alone does not prove every business flow. Private authenticated probes require the explicit existing credential and trusted branch context. The web-delivery caller can run this check after delivery when `health: true`, using `.ci/health-staging.json` or `.ci/health-production.json` unless `health_config` says otherwise. Passing staging health does not itself authorize a production release.
 
 ## Details
 
-- [Configuration and operating guide](https://github.com/jumahamdan/github-actions/blob/6d271810b46709f1d6079d563235f05ef396b0d5/docs/deployment.md)
-- [Exact inputs, outputs and secret names](https://github.com/jumahamdan/github-actions/blob/6d271810b46709f1d6079d563235f05ef396b0d5/docs/workflow-contracts.md#v2-health)
-- [Workflow source](https://github.com/jumahamdan/github-actions/blob/6d271810b46709f1d6079d563235f05ef396b0d5/.github/workflows/v2-health.yml)
+- [Configuration and operating guide](https://github.com/jumahamdan/github-actions/blob/574a4f7554b49e8b4c82653a53f4dd5b540dfb4e/docs/deployment.md)
+- [Exact inputs, outputs and secret names](https://github.com/jumahamdan/github-actions/blob/574a4f7554b49e8b4c82653a53f4dd5b540dfb4e/docs/workflow-contracts.md#v2-health)
+- [Workflow source](https://github.com/jumahamdan/github-actions/blob/574a4f7554b49e8b4c82653a53f4dd5b540dfb4e/.github/workflows/v2-health.yml)
 - [All workflows](https://github.com/jumahamdan/github-actions/wiki/Workflow-index)
