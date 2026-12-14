@@ -16,7 +16,7 @@ Live calls can incur charges. The product supplies its existing provider credent
 
 ## Details
 
-- [Configuration and operating guide](https://github.com/jumahamdan/github-actions/blob/574a4f7554b49e8b4c82653a53f4dd5b540dfb4e/docs/ai-evaluations.md)
-- [Exact inputs, outputs and secret names](https://github.com/jumahamdan/github-actions/blob/574a4f7554b49e8b4c82653a53f4dd5b540dfb4e/docs/workflow-contracts.md#v2-ai-live)
-- [Workflow source](https://github.com/jumahamdan/github-actions/blob/574a4f7554b49e8b4c82653a53f4dd5b540dfb4e/.github/workflows/v2-ai-live.yml)
+- [Configuration and operating guide](https://github.com/jumahamdan/github-actions/blob/3cb8469efa183eafc3ae711007bf80c2ae4d1094/docs/ai-evaluations.md)
+- [Exact inputs, outputs and secret names](https://github.com/jumahamdan/github-actions/blob/3cb8469efa183eafc3ae711007bf80c2ae4d1094/docs/workflow-contracts.md#v2-ai-live)
+- [Workflow source](https://github.com/jumahamdan/github-actions/blob/3cb8469efa183eafc3ae711007bf80c2ae4d1094/.github/workflows/v2-ai-live.yml)
 - [All workflows](https://github.com/jumahamdan/github-actions/wiki/Workflow-index)

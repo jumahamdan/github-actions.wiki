@@ -14,7 +14,7 @@ Keep it until its consumers have migrated through their own reviewed changes. Re
 
 ## Details
 
-- [Current replacement guidance](https://github.com/jumahamdan/github-actions/blob/574a4f7554b49e8b4c82653a53f4dd5b540dfb4e/docs/ai-evaluations.md)
-- [Compatibility policy](https://github.com/jumahamdan/github-actions/blob/574a4f7554b49e8b4c82653a53f4dd5b540dfb4e/docs/workflow-catalog.md#legacy-compatibility)
-- [Original callable workflow](https://github.com/jumahamdan/github-actions/blob/574a4f7554b49e8b4c82653a53f4dd5b540dfb4e/.github/workflows/ai-code-review.yml)
+- [Current replacement guidance](https://github.com/jumahamdan/github-actions/blob/3cb8469efa183eafc3ae711007bf80c2ae4d1094/docs/ai-evaluations.md)
+- [Compatibility policy](https://github.com/jumahamdan/github-actions/blob/3cb8469efa183eafc3ae711007bf80c2ae4d1094/docs/workflow-catalog.md#legacy-compatibility)
+- [Original callable workflow](https://github.com/jumahamdan/github-actions/blob/3cb8469efa183eafc3ae711007bf80c2ae4d1094/.github/workflows/ai-code-review.yml)
 - [All workflows](https://github.com/jumahamdan/github-actions/wiki/Workflow-index)

@@ -5,9 +5,9 @@ Adopt one product at a time. Keep its current working pipeline while the selecte
 ## Choose the product’s entrypoints
 
 1. Inventory the existing CI, build output, hosting/store targets and release process.
-2. Select the relevant [product caller starters](https://github.com/jumahamdan/github-actions/blob/574a4f7554b49e8b4c82653a53f4dd5b540dfb4e/templates/callers/README.md).
+2. Select the relevant [product caller starters](https://github.com/jumahamdan/github-actions/blob/3cb8469efa183eafc3ae711007bf80c2ae4d1094/templates/callers/README.md).
 3. Pin the shared workflows to a reviewed full commit and supply the actual product configuration.
-4. Run the selected checks and verify a real staging candidate before enabling delivery. Web delivery can add a deployed-health check with `health: true`; the [Cloudflare starter](https://github.com/jumahamdan/github-actions/blob/574a4f7554b49e8b4c82653a53f4dd5b540dfb4e/templates/callers/cloudflare.json) shows staging and release with it enabled.
+4. Run the selected checks and verify a real staging candidate before enabling delivery. Web delivery can add a deployed-health check with `health: true`; the [Cloudflare starter](https://github.com/jumahamdan/github-actions/blob/3cb8469efa183eafc3ae711007bf80c2ae4d1094/templates/callers/cloudflare.json) shows staging and release with it enabled.
 5. Keep production promotion as the product owner’s deliberate decision.
 
 The templates do not create accounts, signing identities or secrets. Use the project’s existing credentials and pass only the named credentials needed by each job. Keep existing Sentry monitoring enabled where it is used. Apple compilation and signing stay in Xcode Cloud or an explicitly authorized Mac lane; there is no GitHub macOS runner.
@@ -24,8 +24,8 @@ A successful upload or store submission can still be waiting for processing or r
 
 ## Reference
 
-- [Integration guide](https://github.com/jumahamdan/github-actions/blob/574a4f7554b49e8b4c82653a53f4dd5b540dfb4e/docs/integration.md)
-- [Existing credentials, variables and identity](https://github.com/jumahamdan/github-actions/blob/574a4f7554b49e8b4c82653a53f4dd5b540dfb4e/docs/credentials.md)
-- [Exact caller inputs and outputs](https://github.com/jumahamdan/github-actions/blob/574a4f7554b49e8b4c82653a53f4dd5b540dfb4e/docs/workflow-contracts.md)
-- [Capability coverage and adoption limits](https://github.com/jumahamdan/github-actions/blob/574a4f7554b49e8b4c82653a53f4dd5b540dfb4e/docs/capabilities.md)
+- [Integration guide](https://github.com/jumahamdan/github-actions/blob/3cb8469efa183eafc3ae711007bf80c2ae4d1094/docs/integration.md)
+- [Existing credentials, variables and identity](https://github.com/jumahamdan/github-actions/blob/3cb8469efa183eafc3ae711007bf80c2ae4d1094/docs/credentials.md)
+- [Exact caller inputs and outputs](https://github.com/jumahamdan/github-actions/blob/3cb8469efa183eafc3ae711007bf80c2ae4d1094/docs/workflow-contracts.md)
+- [Capability coverage and adoption limits](https://github.com/jumahamdan/github-actions/blob/3cb8469efa183eafc3ae711007bf80c2ae4d1094/docs/capabilities.md)
 - [All workflows](https://github.com/jumahamdan/github-actions/wiki/Workflow-index)
